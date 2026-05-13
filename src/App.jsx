@@ -1,4 +1,5 @@
 import About from './components/About'
+import Availability from './components/Availability'
 import Contact from './components/Contact'
 import Education from './components/Education'
 import Experience from './components/Experience'
@@ -15,6 +16,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <Availability />
         <About />
         <Skills />
         <Projects />

@@ -17,6 +17,13 @@ function Contact() {
             Estoy abierto a oportunidades como Software Developer, Backend Developer o Full Stack Developer con foco en Python, FastAPI, React, APIs REST e IA aplicada.
           </p>
 
+          <div className="mx-auto mt-7 max-w-3xl rounded-3xl border border-cyan-300/15 bg-cyan-300/[0.05] p-5 text-left md:p-6">
+            <p className="mb-2 text-xs font-semibold uppercase tracking-[0.28em] text-cyan-300">Qué busco</p>
+            <p className="leading-8 text-slate-200">
+              Busco incorporarme a un equipo donde pueda aportar en backend, APIs REST, automatización y desarrollo full-stack, aprendiendo de perfiles con más experiencia y entregando valor desde el primer día.
+            </p>
+          </div>
+
           <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm text-slate-300">
             <a href={`mailto:${profile.email}`} className="inline-flex items-center gap-2 rounded-full border border-white/10 px-4 py-2 hover:text-cyan-200" aria-label="Enviar email a Jonathan Higes Baragoitia">
               <Mail size={16} /> {profile.email}

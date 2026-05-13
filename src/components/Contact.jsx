@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
-import { BriefcaseBusiness, Code2, Mail } from 'lucide-react'
+import { FileText, Mail } from 'lucide-react'
 import { profile } from '../data/portfolio'
+import { GitHubIcon, LinkedInIcon } from './SocialIcons'
 
 function Contact() {
   return (
@@ -10,7 +11,7 @@ function Contact() {
           <div className="absolute inset-x-12 top-0 h-px bg-gradient-to-r from-transparent via-emerald-300/80 to-transparent" />
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.32em] text-emerald-300">Contacto</p>
           <h2 className="mx-auto max-w-3xl text-balance text-3xl font-semibold tracking-tight text-white md:text-5xl">
-            Buscas un perfil junior con base tecnica solida, proyectos reales y ganas de aportar desde el primer dia?
+            ¿Buscas un perfil junior con base técnica sólida, proyectos reales y ganas de aportar desde el primer día?
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-300">
             Estoy abierto a oportunidades como Software Developer, Backend Developer o Full Stack Developer con foco en Python, FastAPI, React, APIs REST e IA aplicada.
@@ -21,10 +22,10 @@ function Contact() {
               <Mail size={16} /> {profile.email}
             </a>
             <a href={profile.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/10 px-4 py-2 hover:text-cyan-200" aria-label="Abrir GitHub de Jonathan Higes Baragoitia">
-              <Code2 size={16} /> GitHub
+              <GitHubIcon size={16} /> GitHub
             </a>
             <a href={profile.linkedin} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/10 px-4 py-2 hover:text-violet-200" aria-label="Abrir LinkedIn de Jonathan Higes Baragoitia">
-              <BriefcaseBusiness size={16} /> LinkedIn
+              <LinkedInIcon size={16} /> LinkedIn
             </a>
           </div>
 
@@ -32,8 +33,11 @@ function Contact() {
             <a href={`mailto:${profile.email}`} className="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-300 px-6 py-3 font-semibold text-slate-950 transition hover:bg-emerald-200 focus:outline-none focus:ring-2 focus:ring-emerald-300 focus:ring-offset-2 focus:ring-offset-slate-950">
               <Mail size={18} /> Contactar por email
             </a>
+            <a href={profile.cv} download className="inline-flex items-center justify-center gap-2 rounded-full border border-emerald-300/25 bg-emerald-300/10 px-6 py-3 font-semibold text-emerald-100 transition hover:border-emerald-200/60 hover:bg-emerald-300/15 focus:outline-none focus:ring-2 focus:ring-emerald-300/60">
+              <FileText size={18} /> Descargar CV
+            </a>
             <a href={profile.github} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-6 py-3 font-semibold text-cyan-100 transition hover:border-cyan-200/60 hover:bg-cyan-300/15 focus:outline-none focus:ring-2 focus:ring-cyan-300/60">
-              <Code2 size={18} /> Ver GitHub
+              <GitHubIcon size={18} /> Ver GitHub
             </a>
           </div>
         </motion.div>

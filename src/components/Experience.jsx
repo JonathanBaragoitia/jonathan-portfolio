@@ -4,17 +4,17 @@ import SectionHeader from './SectionHeader'
 
 function Experience() {
   const tasks = [
-    'Implementacion y personalizacion de funcionalidades web con JavaScript, HTML y CSS.',
-    'Integracion de servicios web y APIs.',
-    'Desarrollo de scripts en Python para automatizacion de procesos internos.',
-    'Mantenimiento y optimizacion de plataforma WordPress.',
-    'Mejora de interaccion y experiencia de usuario.',
+    'Implementación y personalización de funcionalidades web con JavaScript, HTML y CSS.',
+    'Integración de servicios web y APIs.',
+    'Desarrollo de scripts en Python para automatización de procesos internos.',
+    'Mantenimiento y optimización de plataforma WordPress.',
+    'Mejora de interacción y experiencia de usuario.',
   ]
 
   return (
     <section id="experiencia" className="py-20 md:py-28">
       <div className="section-shell">
-        <SectionHeader eyebrow="Experiencia" title="Experiencia web y automatizacion en entorno real" />
+        <SectionHeader eyebrow="Experiencia" title="Experiencia web y automatización en entorno real" />
         <motion.article className="glass-card neon-border mx-auto max-w-4xl rounded-3xl p-7 md:p-10" initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.35 }} transition={{ duration: 0.55 }}>
           <div className="flex flex-col gap-5 md:flex-row md:items-start md:justify-between">
             <div className="flex gap-4">

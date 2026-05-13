@@ -1,14 +1,15 @@
 import { motion } from 'framer-motion'
-import { Code2, ExternalLink } from 'lucide-react'
+import { ExternalLink } from 'lucide-react'
 import { projects } from '../data/portfolio'
 import SectionHeader from './SectionHeader'
+import { GitHubIcon } from './SocialIcons'
 
 function Projects() {
   return (
     <section id="proyectos" className="py-20 md:py-28">
       <div className="section-shell">
-        <SectionHeader eyebrow="Proyectos destacados" title="Portfolio tecnico con foco en backend, producto e IA aplicada">
-          Proyectos pensados para mostrar criterio tecnico, arquitectura cliente-servidor y capacidad de construir soluciones completas.
+        <SectionHeader eyebrow="Proyectos destacados" title="Portfolio técnico con foco en backend, producto e IA aplicada">
+          Proyectos pensados para mostrar criterio técnico, arquitectura cliente-servidor y capacidad de construir soluciones completas.
         </SectionHeader>
         <div className="grid gap-6 lg:grid-cols-2">
           {projects.map((project, index) => (
@@ -35,6 +36,15 @@ function Projects() {
                 </ul>
               )}
 
+              <div className="mt-6 grid gap-3">
+                {project.details.map((detail) => (
+                  <div key={detail.label} className="rounded-2xl border border-white/10 bg-white/[0.03] p-4">
+                    <p className="text-xs font-semibold uppercase tracking-[0.22em] text-cyan-300">{detail.label}</p>
+                    <p className="mt-2 text-sm leading-6 text-slate-300">{detail.text}</p>
+                  </div>
+                ))}
+              </div>
+
               <div className="mt-7 flex flex-wrap gap-2">
                 {project.stack.map((tech) => (
                   <span key={tech} className="rounded-full border border-cyan-300/15 bg-cyan-300/[0.06] px-3 py-1.5 text-xs font-medium text-cyan-100">{tech}</span>
@@ -43,10 +53,10 @@ function Projects() {
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a href={project.github} target="_blank" rel="noreferrer" aria-label={`Abrir repositorio GitHub de ${project.name}`} className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-100 focus:outline-none focus:ring-2 focus:ring-cyan-300 focus:ring-offset-2 focus:ring-offset-slate-950">
-                  <Code2 size={17} /> GitHub
+                  <GitHubIcon size={17} /> GitHub
                 </a>
                 <a href={project.github} target="_blank" rel="noreferrer" aria-label={`Ver detalles de ${project.name}`} className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 px-5 py-3 text-sm font-semibold text-slate-200 transition hover:border-violet-300/40 hover:text-violet-200 focus:outline-none focus:ring-2 focus:ring-violet-300/60">
-                  Ver detalles <ExternalLink size={17} />
+                  Ver detalles en GitHub <ExternalLink size={17} />
                 </a>
               </div>
             </motion.article>

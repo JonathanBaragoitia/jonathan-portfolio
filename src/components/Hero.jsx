@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
-import { ArrowDown, BriefcaseBusiness, Code2, Mail, MapPin, Sparkles } from 'lucide-react'
+import { ArrowDown, FileText, Mail, MapPin, Sparkles } from 'lucide-react'
 import { profile } from '../data/portfolio'
+import { GitHubIcon, LinkedInIcon } from './SocialIcons'
 
 function Hero() {
   return (
@@ -28,11 +29,14 @@ function Hero() {
             <a href={`mailto:${profile.email}`} className="inline-flex items-center justify-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-6 py-3 font-semibold text-cyan-100 transition hover:border-cyan-200/60 hover:bg-cyan-300/15 focus:outline-none focus:ring-2 focus:ring-cyan-300/60">
               <Mail size={18} /> Contactar
             </a>
+            <a href={profile.cv} download className="inline-flex items-center justify-center gap-2 rounded-full border border-emerald-300/25 bg-emerald-300/10 px-6 py-3 font-semibold text-emerald-100 transition hover:border-emerald-200/60 hover:bg-emerald-300/15 focus:outline-none focus:ring-2 focus:ring-emerald-300/60">
+              <FileText size={18} /> Descargar CV
+            </a>
             <a href={profile.github} target="_blank" rel="noreferrer" aria-label="Abrir GitHub de Jonathan Higes Baragoitia" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 px-6 py-3 font-semibold text-slate-200 transition hover:border-violet-300/40 hover:text-violet-200 focus:outline-none focus:ring-2 focus:ring-violet-300/60">
-              <Code2 size={18} /> GitHub
+              <GitHubIcon size={18} /> GitHub
             </a>
             <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="Abrir LinkedIn de Jonathan Higes Baragoitia" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 px-6 py-3 font-semibold text-slate-200 transition hover:border-emerald-300/40 hover:text-emerald-200 focus:outline-none focus:ring-2 focus:ring-emerald-300/60">
-              <BriefcaseBusiness size={18} /> LinkedIn
+              <LinkedInIcon size={18} /> LinkedIn
             </a>
           </div>
         </motion.div>
@@ -45,8 +49,8 @@ function Hero() {
             <div className="space-y-4 font-mono text-sm text-slate-300">
               <p><span className="text-emerald-300">jonathan@portfolio</span>:~$ stack --focus backend</p>
               <p className="text-cyan-200">Python FastAPI React Docker REST APIs</p>
-              <p><span className="text-violet-300">status</span>: construyendo productos utiles</p>
-              <p><span className="text-emerald-300">ai</span>: Ollama + LLMs locales + automatizacion</p>
+              <p><span className="text-violet-300">status</span>: construyendo productos útiles</p>
+              <p><span className="text-emerald-300">ai</span>: Ollama + LLMs locales + automatización</p>
             </div>
             <div className="mt-10 grid grid-cols-3 gap-3 text-center">
               {['APIs', 'IA', 'Full-stack'].map((item) => (

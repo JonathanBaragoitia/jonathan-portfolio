@@ -6,8 +6,8 @@ function Skills() {
   return (
     <section id="stack" className="py-20 md:py-28">
       <div className="section-shell">
-        <SectionHeader eyebrow="Stack tecnico" title="Tecnologias para construir APIs, dashboards y herramientas reales">
-          Un stack practico para desarrollar backend, interfaces modernas, bases de datos y flujos con IA local.
+        <SectionHeader eyebrow="Stack técnico" title="Tecnologías para construir APIs, dashboards y herramientas reales">
+          Un stack práctico para desarrollar backend, interfaces modernas, bases de datos y flujos con IA local.
         </SectionHeader>
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-5">
           {skills.map((group, index) => {

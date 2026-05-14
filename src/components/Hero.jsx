@@ -45,12 +45,12 @@ function Hero() {
           <div className="absolute -inset-8 rounded-full bg-cyan-400/10 blur-3xl" />
           <div className="glass-card neon-border relative overflow-hidden rounded-[2rem] p-6">
             <div className="absolute right-6 top-6 rounded-full border border-cyan-300/20 bg-cyan-300/10 p-3 text-cyan-200"><Sparkles size={22} /></div>
-            <div className="mb-10 flex items-center gap-2 text-xs uppercase tracking-[0.28em] text-slate-400"><span className="h-px w-10 bg-cyan-300/60" /> AI build console</div>
+            <div className="mb-10 flex items-center gap-2 text-xs uppercase tracking-[0.28em] text-slate-400"><span className="h-px w-10 bg-cyan-300/60" /> Backend & AI stack</div>
             <div className="space-y-4 font-mono text-sm text-slate-300">
-              <p><span className="text-emerald-300">jonathan@devstation</span>:~$ stack --focus backend</p>
+              <p><span className="text-emerald-300">jonathan@backend</span>:~$ stack --focus backend</p>
               <p className="text-cyan-200">Python FastAPI React Docker REST APIs</p>
-              <p><span className="text-violet-300">status</span>: building useful products</p>
-              <p><span className="text-emerald-300">ai</span>: local LLMs + automation</p>
+              <p><span className="text-violet-300">focus</span>: API design + automation</p>
+              <p><span className="text-emerald-300">ai</span>: local LLMs for practical tooling</p>
             </div>
             <div className="mt-10 grid grid-cols-3 gap-3 text-center">
               {['APIs', 'IA', 'Full-stack'].map((item) => (

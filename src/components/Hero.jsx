@@ -19,17 +19,17 @@ function Hero() {
           <h1 className="text-balance text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-7xl">{profile.name}</h1>
           <p className="mt-5 text-xl font-medium text-cyan-200 md:text-2xl">Software Developer | Backend & AI Applications</p>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
-            Construyo aplicaciones full-stack, APIs REST y herramientas con IA aplicada usando Python, FastAPI, React y Docker.
+            Desarrollo aplicaciones full-stack, APIs REST y herramientas con IA aplicada usando Python, FastAPI, React y Docker.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <a href="#proyectos" className="inline-flex items-center justify-center gap-2 rounded-full bg-cyan-300 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-200 focus:outline-none focus:ring-2 focus:ring-cyan-200 focus:ring-offset-2 focus:ring-offset-slate-950">
+            <a href="#proyectos" aria-label="Ver proyectos destacados" className="inline-flex items-center justify-center gap-2 rounded-full bg-cyan-300 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-200 focus:outline-none focus:ring-2 focus:ring-cyan-200 focus:ring-offset-2 focus:ring-offset-slate-950">
               Ver proyectos <ArrowDown size={18} />
             </a>
-            <a href={`mailto:${profile.email}`} className="inline-flex items-center justify-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-6 py-3 font-semibold text-cyan-100 transition hover:border-cyan-200/60 hover:bg-cyan-300/15 focus:outline-none focus:ring-2 focus:ring-cyan-300/60">
+            <a href={`mailto:${profile.email}`} aria-label="Contactar por email con Jonathan Higes Baragoitia" className="inline-flex items-center justify-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-6 py-3 font-semibold text-cyan-100 transition hover:border-cyan-200/60 hover:bg-cyan-300/15 focus:outline-none focus:ring-2 focus:ring-cyan-300/60">
               <Mail size={18} /> Contactar
             </a>
-            <a href={profile.cv} download className="inline-flex items-center justify-center gap-2 rounded-full border border-emerald-300/25 bg-emerald-300/10 px-6 py-3 font-semibold text-emerald-100 transition hover:border-emerald-200/60 hover:bg-emerald-300/15 focus:outline-none focus:ring-2 focus:ring-emerald-300/60">
+            <a href={profile.cv} download aria-label="Descargar CV de Jonathan Higes Baragoitia" className="inline-flex items-center justify-center gap-2 rounded-full border border-emerald-300/25 bg-emerald-300/10 px-6 py-3 font-semibold text-emerald-100 transition hover:border-emerald-200/60 hover:bg-emerald-300/15 focus:outline-none focus:ring-2 focus:ring-emerald-300/60">
               <FileText size={18} /> Descargar CV
             </a>
             <a href={profile.github} target="_blank" rel="noreferrer" aria-label="Abrir GitHub de Jonathan Higes Baragoitia" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 px-6 py-3 font-semibold text-slate-200 transition hover:border-violet-300/40 hover:text-violet-200 focus:outline-none focus:ring-2 focus:ring-violet-300/60">
@@ -47,10 +47,10 @@ function Hero() {
             <div className="absolute right-6 top-6 rounded-full border border-cyan-300/20 bg-cyan-300/10 p-3 text-cyan-200"><Sparkles size={22} /></div>
             <div className="mb-10 flex items-center gap-2 text-xs uppercase tracking-[0.28em] text-slate-400"><span className="h-px w-10 bg-cyan-300/60" /> AI build console</div>
             <div className="space-y-4 font-mono text-sm text-slate-300">
-              <p><span className="text-emerald-300">jonathan@portfolio</span>:~$ stack --focus backend</p>
+              <p><span className="text-emerald-300">jonathan@devstation</span>:~$ stack --focus backend</p>
               <p className="text-cyan-200">Python FastAPI React Docker REST APIs</p>
-              <p><span className="text-violet-300">status</span>: construyendo productos útiles</p>
-              <p><span className="text-emerald-300">ai</span>: Ollama + LLMs locales + automatización</p>
+              <p><span className="text-violet-300">status</span>: building useful products</p>
+              <p><span className="text-emerald-300">ai</span>: local LLMs + automation</p>
             </div>
             <div className="mt-10 grid grid-cols-3 gap-3 text-center">
               {['APIs', 'IA', 'Full-stack'].map((item) => (

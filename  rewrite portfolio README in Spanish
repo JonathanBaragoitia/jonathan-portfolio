@@ -1,0 +1,173 @@
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/README.md b/README.md[m
+[1mindex cc66dac..2e5a350 100644[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@ -1,132 +1,77 @@[m
+[31m-# Jonathan Higes Baragoitia | Portfolio[m
+[32m+[m[32m# Jonathan Higes Baragoitia — Portfolio[m
+ [m
+[31m-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=111827)[m
+[31m-![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)[m
+[31m-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?logo=tailwindcss&logoColor=white)[m
+[31m-![Framer Motion](https://img.shields.io/badge/Framer_Motion-Animations-8B5CF6?logo=framer&logoColor=white)[m
+[31m-![License: MIT](https://img.shields.io/badge/License-MIT-22C55E.svg)[m
+[32m+[m[32mPortfolio profesional de desarrollador software enfocado en backend, APIs REST, automatización e inteligencia artificial aplicada al desarrollo.[m
+ [m
+[31m-Portfolio profesional de Jonathan Higes Baragoitia, Software Developer junior/junior+ con foco en backend, APIs REST, automatización, IA aplicada y desarrollo full-stack.[m
+[32m+[m[32m## Demo online[m
+ [m
+[31m-El objetivo del proyecto es presentar de forma clara experiencia, stack técnico, proyectos destacados y vías de contacto para recruiters y equipos técnicos.[m
+[32m+[m[32mPortfolio desplegado en Vercel:[m
+ [m
+[31m-## Demo Online[m
+[32m+[m[32mhttps://jonathan-portfolio-ashy.vercel.app[m
+ [m
+[31m-[https://jonathan-portfolio.vercel.app](https://jonathan-portfolio.vercel.app)[m
+[31m-[m
+[31m-## Preview[m
+[31m-[m
+[31m-La imagen social del portfolio está disponible en:[m
+[31m-[m
+[31m-```text[m
+[31m-public/og-preview.png[m
+[31m-```[m
+[31m-[m
+[31m-Esta imagen se usa para previews en LinkedIn, Discord, WhatsApp, Twitter/X y plataformas compatibles con Open Graph.[m
+[31m-[m
+[31m-## Enfoque[m
+[32m+[m[32m## Enfoque profesional[m
+ [m
+ Desarrollo backend, APIs REST, integración de IA, flujos con Docker, aplicaciones full-stack y desarrollo orientado a producto.[m
+ [m
+[31m-El portfolio está planteado para mostrar una base técnica sólida, proyectos reales y una comunicación clara del valor que puedo aportar en equipos de desarrollo.[m
+[31m-[m
+[31m-## Stack Tecnológico[m
+[32m+[m[32m## Stack tecnológico[m
+ [m
+ - React[m
+ - Vite[m
+ - Tailwind CSS[m
+ - Framer Motion[m
+[31m-- Lucide React[m
+ - JavaScript[m
+[31m-- HTML[m
+[31m-- CSS[m
+[32m+[m[32m- Git[m
+[32m+[m[32m- GitHub[m
+[32m+[m[32m- Vercel[m
+ [m
+[31m-## Proyectos Destacados[m
+[32m+[m[32m## Proyectos destacados[m
+ [m
+ ### AI API Auditor[m
+ [m
+[31m-SaaS de auditoría inteligente de APIs OpenAPI/Swagger con FastAPI, React, PostgreSQL, Docker, Alembic, GitHub Actions y Ollama.[m
+[31m-[m
+[31m-Incluye autenticación JWT, dashboard, historial de auditorías y comparación evolutiva.[m
+[32m+[m[32mPlataforma SaaS de auditoría inteligente de APIs OpenAPI/Swagger desarrollada con FastAPI, React, PostgreSQL, Docker e integración con LLM local mediante Ollama.[m
+ [m
+ ### TaskPilot AI[m
+ [m
+[31m-Aplicación full-stack de gestión de tareas con asistencia de IA local.[m
+[31m-[m
+[31m-Construida con FastAPI, React, Ollama, JWT, SQLAlchemy y Docker, con foco en arquitectura backend clara y flujos autenticados.[m
+[32m+[m[32mAplicación full-stack de gestión de tareas con asistencia de IA local, autenticación, dashboard y arquitectura backend robusta.[m
+ [m
+ ### FastAPI Monitoring Dashboard[m
+ [m
+[31m-Herramienta de monitorización para servicios, latencia, uptime y métricas del sistema.[m
+[32m+[m[32mHerramienta de monitorización de servicios, latencia, uptime y métricas del sistema.[m
+ [m
+[31m-Desarrollada con FastAPI, Python, Docker, Chart.js y psutil.[m
+[32m+[m[32m### Reportes Urbanos[m
+ [m
+[31m-### Urban Reports Platform[m
+[32m+[m[32mAplicación full-stack para reportar incidencias urbanas con Django, React, autenticación, CRUD, filtros y gestión de datos.[m
+ [m
+[31m-Plataforma full-stack para gestión de incidencias urbanas.[m
+[32m+[m[32m## Funcionalidades del portfolio[m
+ [m
+[31m-Desarrollada con Django, React y Django REST Framework, incluyendo CRUD, autenticación y filtros.[m
+[32m+[m[32m- Diseño responsive[m
+[32m+[m[32m- Estética cyberpunk/IA sobria[m
+[32m+[m[32m- Secciones de experiencia, proyectos, stack y contacto[m
+[32m+[m[32m- Botón de descarga de CV[m
+[32m+[m[32m- Enlaces a GitHub y LinkedIn[m
+[32m+[m[32m- Metadatos Open Graph para compartir en LinkedIn[m
+[32m+[m[32m- Despliegue en Vercel[m
+ [m
+[31m-## Funcionalidades Del Portfolio[m
+[32m+[m[32m## Ejecución local[m
+ [m
+[31m-- Diseño dark mode con estética cyberpunk / IA futurista sobria.[m
+[31m-- Hero profesional con llamadas a la acción claras.[m
+[31m-- Secciones de perfil, stack técnico, proyectos, experiencia, formación, diferenciales y contacto.[m
+[31m-- Cards de proyectos con descripción, stack, funcionalidades y detalles técnicos breves.[m
+[31m-- Descarga directa del CV desde `public/CV_Jonathan_Higes_Baragoitia.pdf`.[m
+[31m-- Iconos SVG reales para GitHub y LinkedIn.[m
+[31m-- Animaciones suaves con Framer Motion.[m
+[31m-- Diseño responsive para móvil, tablet y escritorio.[m
+[31m-- Metadatos SEO, Open Graph y Twitter Cards preparados para compartir.[m
+[32m+[m[32mInstalar dependencias:[m
+ [m
+[31m-## Estructura Del Proyecto[m
+[31m-[m
+[31m-```text[m
+[31m-jonathan-portfolio/[m
+[31m-├── public/[m
+[31m-│   ├── CV_Jonathan_Higes_Baragoitia.pdf[m
+[31m-│   ├── favicon.svg[m
+[31m-│   └── og-preview.png[m
+[31m-├── src/[m
+[31m-│   ├── components/[m
+[31m-│   ├── data/[m
+[31m-│   ├── App.jsx[m
+[31m-│   ├── index.css[m
+[31m-│   └── main.jsx[m
+[31m-├── index.html[m
+[31m-├── package.json[m
+[31m-└── vite.config.js[m
+[31m-```[m
+[31m-[m
+[31m-## Ejecución Local[m
+[31m-[m
+[31m-```bash[m
+ npm install[m
+[31m-npm run dev[m
+[31m-```[m
+ [m
+[31m-## Scripts NPM[m
+[32m+[m[32mLevantar entorno de desarrollo:[m
+ [m
+[31m-- `npm run dev`: inicia el entorno de desarrollo.[m
+[31m-- `npm run build`: genera el build de producción.[m
+[31m-- `npm run preview`: previsualiza el build localmente.[m
+[31m-- `npm run lint`: ejecuta la revisión de linting.[m
+[32m+[m[32mnpm run dev[m
+ [m
+[31m-## Links Importantes[m
+[32m+[m[32mGenerar build de producción:[m
+ [m
+[31m-- Portfolio: [jonathan-portfolio.vercel.app](https://jonathan-portfolio.vercel.app)[m
+[31m-- GitHub: [JonathanBaragoitia](https://github.com/JonathanBaragoitia)[m
+[31m-- LinkedIn: [Jonathan Higes Baragoitia](https://www.linkedin.com/in/jonathan-higes-baragoitia-b176ba12a/)[m
+[31m-- Email: [jonathanbaragoitia@gmail.com](mailto:jonathanbaragoitia@gmail.com)[m
+[32m+[m[32mnpm run build[m
+ [m
+ ## Contacto[m
+ [m
+[31m-Estoy abierto a oportunidades como Software Developer, Backend Developer o Full Stack Developer con foco en Python, FastAPI, React, APIs REST, automatización e IA aplicada.[m
+[32m+[m[32m- Portfolio: https://jonathan-portfolio-ashy.vercel.app[m
+[32m+[m[32m- GitHub: https://github.com/JonathanBaragoitia[m
+[32m+[m[32m- LinkedIn: https://www.linkedin.com/in/jonathan-higes-baragoitia-b176ba12a/[m
+[32m+[m[32m- Email: jonathanbaragoitia@gmail.com[m
+ [m
+[31m-## Última Actualización[m
+[32m+[m[32m## Última actualización[m
+ [m
+ 2026[m
+[31m-[m
+[31m-## Licencia[m
+[31m-[m
+[31m-MIT. El código puede usarse como referencia, respetando la autoría del contenido personal, el CV y los datos de contacto.[m
